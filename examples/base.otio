@@ -1,0 +1,173 @@
+{
+ "OTIO_SCHEMA": "Timeline.1",
+ "name": "launch-video",
+ "tracks": {
+  "OTIO_SCHEMA": "Stack.1",
+  "children": [
+   {
+    "OTIO_SCHEMA": "Track.1",
+    "name": "V1",
+    "kind": "Video",
+    "children": [
+     {
+      "OTIO_SCHEMA": "Clip.1",
+      "name": "intro",
+      "media_reference": {
+       "OTIO_SCHEMA": "ExternalReference.1",
+       "target_url": "intro.mp4"
+      },
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "value": 0,
+        "rate": 24
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "value": 48,
+        "rate": 24
+       }
+      },
+      "metadata": {
+       "vc": {
+        "id": "intro",
+        "params": {
+         "mediaDur": 200
+        }
+       }
+      }
+     },
+     {
+      "OTIO_SCHEMA": "Clip.1",
+      "name": "interview",
+      "media_reference": {
+       "OTIO_SCHEMA": "ExternalReference.1",
+       "target_url": "int.mp4"
+      },
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "value": 100,
+        "rate": 24
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "value": 240,
+        "rate": 24
+       }
+      },
+      "metadata": {
+       "vc": {
+        "id": "interview",
+        "params": {
+         "link": "L1",
+         "mediaDur": 400
+        }
+       }
+      }
+     },
+     {
+      "OTIO_SCHEMA": "Clip.1",
+      "name": "outro",
+      "media_reference": {
+       "OTIO_SCHEMA": "ExternalReference.1",
+       "target_url": "outro.mp4"
+      },
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "value": 0,
+        "rate": 24
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "value": 72,
+        "rate": 24
+       }
+      },
+      "metadata": {
+       "vc": {
+        "id": "outro",
+        "params": {}
+       }
+      }
+     }
+    ]
+   },
+   {
+    "OTIO_SCHEMA": "Track.1",
+    "name": "V2",
+    "kind": "Video",
+    "children": []
+   },
+   {
+    "OTIO_SCHEMA": "Track.1",
+    "name": "A1",
+    "kind": "Audio",
+    "children": [
+     {
+      "OTIO_SCHEMA": "Clip.1",
+      "name": "music",
+      "media_reference": {
+       "OTIO_SCHEMA": "ExternalReference.1",
+       "target_url": "m.wav"
+      },
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "value": 0,
+        "rate": 24
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "value": 360,
+        "rate": 24
+       }
+      },
+      "metadata": {
+       "vc": {
+        "id": "music",
+        "params": {
+         "vol": 0.8
+        }
+       }
+      }
+     },
+     {
+      "OTIO_SCHEMA": "Clip.1",
+      "name": "interview_a",
+      "media_reference": {
+       "OTIO_SCHEMA": "ExternalReference.1",
+       "target_url": "int.wav"
+      },
+      "source_range": {
+       "OTIO_SCHEMA": "TimeRange.1",
+       "start_time": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "value": 100,
+        "rate": 24
+       },
+       "duration": {
+        "OTIO_SCHEMA": "RationalTime.1",
+        "value": 240,
+        "rate": 24
+       }
+      },
+      "metadata": {
+       "vc": {
+        "id": "interview_a",
+        "params": {
+         "link": "L1"
+        }
+       }
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

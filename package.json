@@ -1,0 +1,1 @@
+{"name":"vc-video","version":"0.1.0","type":"module","bin":{"vc":"vc.js"},"scripts":{"gen":"node gen.js","demo":"node demo.js","serve":"npx serve ."}}
